@@ -240,7 +240,7 @@ const PORTFOLIO = {
     { status: "andamento", instituicao: "PUC-PR",
       curso: { pt: "Pós-graduação em Arquitetura de Soluções Digitais", en: "Graduate Specialization in Digital Solutions Architecture", es: "Posgrado en Arquitectura de Soluciones Digitales" },
       periodo: { pt: "Previsão de conclusão: jun/2027", en: "Expected completion: Jun 2027", es: "Finalización prevista: jun. 2027" } },
-    { status: "andamento", instituicao: "",
+    { status: "andamento", instituicao: "Anhanguera",
       curso: { pt: "Gestão de TI", en: "IT Management", es: "Gestión de TI" },
       periodo: { pt: "jun/2026 – dez/2028 (previsão)", en: "Jun 2026 – Dec 2028 (expected)", es: "jun. 2026 – dic. 2028 (previsto)" } },
     { status: "concluido", instituicao: "Universidade São Judas Tadeu (USJT)",
