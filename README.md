@@ -9,10 +9,27 @@ Site 100% estático (HTML + CSS + JavaScript puro): sem build, sem dependências
 ```
 index.html        → estrutura da página (barra superior, menu lateral, painéis)
 css/style.css     → tema claro/escuro, layout e animações
-js/data.js        → TODO o conteúdo (é aqui que você atualiza o portfólio)
+js/data.js        → TODO o conteúdo profissional, em PT · EN · ES (é aqui que você atualiza o portfólio)
+js/i18n.js        → textos da interface (menus, botões, títulos) nos 3 idiomas
 js/app.js         → páginas, busca, filtros e interações
 assets/           → coloque aqui sua foto (ex.: assets/foto.jpg)
 ```
+
+## Idiomas (PT · EN · ES)
+
+O visitante troca o idioma pelo botão 🌐 no topo. A escolha fica salva no navegador,
+e na primeira visita o site usa o idioma do navegador. Você pode compartilhar um link
+já no idioma certo: `?lang=en` ou `?lang=es` (ex.: `https://maduas.github.io/portfolio/?lang=en`).
+
+No `data.js`, cada texto pode ser:
+
+```js
+cargo: "IT Support Assistant"                                  // igual nos 3 idiomas
+cargo: { pt: "Analista de TI", en: "IT Analyst", es: "Analista de TI" }  // um por idioma
+```
+
+Se faltar `en` ou `es`, aparece a versão em português. Datas são escritas como `"2026-08"`
+(e `fim: null` para "presente"); o mês é traduzido automaticamente.
 
 ## Como atualizar
 
